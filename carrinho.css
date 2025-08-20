@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #2A5477;
+}
+#titulocarrinho{
+    color: #F9BF45;
+    padding-left: 43%;
+    padding-top: 5%;
+}
+#sombra{
+    margin-top:5%;
+    background-color: gray;
+    width: 1920px;
+    height: 601px;
+}
+#branca{
+   
+    background-color:#F8F1DA ;
+    width: 1856px;
+    height:504px ;
+
+}
